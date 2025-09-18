@@ -1,0 +1,18 @@
+/* Light Theme */
+.light-theme {
+  background: #fafafa;
+  color: #111;
+  min-height: 100vh;
+}
+
+/* Dark Theme */
+.dark-theme {
+  background: #202c37;
+  color: #fff;
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
